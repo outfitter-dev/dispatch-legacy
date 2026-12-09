@@ -1,3 +1,12 @@
+> [!WARNING]
+> **Deprecated:** This legacy Python implementation of Dispatch has been superseded by the TypeScript/Bun rewrite at **[outfitter-dev/dispatch](https://github.com/outfitter-dev/dispatch)** and is now archived.
+>
+> To migrate on macOS or Linux:
+> ```bash
+> uv tool uninstall outfitter-dispatch
+> brew install outfitter-dev/tap/dispatch
+> ```
+
 # dispatch
 
 Local control plane for orchestrating Codex and dedicated Hermes agent lanes.
